@@ -1,4 +1,3 @@
-# Olá, eu sou Matheus Antunes 👋
 
 Desenvolvedor com formação em **Análise e Desenvolvimento de Sistemas** no IFSP — Campus Campos do Jordão. Aqui compartilho projetos acadêmicos, experiências de programação e aplicações que desenvolvi ao longo da minha trajetória.
 
