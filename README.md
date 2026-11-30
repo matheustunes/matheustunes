@@ -3,6 +3,8 @@ Desenvolvedor com formação em **Análise e Desenvolvimento de Sistemas** no IF
 
 ## Projetos em destaque
 
+- **[WOOD-01: The Lignum Protocol](https://github.com/matheustunes/WOOD-01-The-Lignum-Protocol)** — jogo 2D de ação e plataforma desenvolvido com JavaScript e Phaser 3.
+
 - **[VitalPlus](https://github.com/matheustunes/VitalPlus-QT)** — sistema desktop de gestão clínica desenvolvido em C++ e Qt Widgets.
 - **[Alerta192](https://github.com/matheustunes/Alerta192.POO)** — jogo em C++ e Raylib ambientado em um plantão de tecnologia na área da saúde.
 - **[Libras Livre](https://github.com/matheustunes/Libras_Livre)** — projeto de extensão com foco em inclusão e Língua Brasileira de Sinais.
